@@ -1,0 +1,13 @@
+[
+    {
+        "id": "8686d13d-e9b1-4a0f-81f2-2892979c2b0a",
+        "nombre": "Pastillas de freno",
+        "marca": "Bosch",
+        "modelo_auto": "Ford",
+        "categoria": "frenos",
+        "precio": 28000.0,
+        "stock": 10,
+        "fecha_ingreso": "2026-06-11T01:29:45.488239",
+        "fecha_modificado": "2026-06-11T01:29:45.488239"
+    }
+]
